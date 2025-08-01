@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Common Core 26</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Notification Bar -->
+  <header>
+    <div class="site-title">Common Core 26</div>
+    <button id="notificationBtn" title="Notifications">
+      <span class="bell">&#128276;</span>
+      <span id="notifCount" class="notif-count"></span>
+    </button>
+  </header>
+
+  <!-- Sidebar -->
+  <nav id="sidebar" class="sidebar closed">
+    <div class="sidebar-header">
+      <button id="sidebarToggle">&#9776;</button>
+    </div>
+    <div class="sidebar-content">
+      <div class="sidebar-section">
+        <button class="sidebar-btn" data-section="lessons">📚 Lessons</button>
+        <div class="sidebar-dropdown" id="lessonsDropdown"></div>
+      </div>
+      <div class="sidebar-section">
+        <button class="sidebar-btn" data-section="exercises">📝 Exercises</button>
+        <div class="sidebar-dropdown" id="exercisesDropdown"></div>
+      </div>
+      <div class="sidebar-section">
+        <button class="sidebar-btn" data-section="summaries">🗒️ Summaries</button>
+        <div class="sidebar-dropdown" id="summariesDropdown"></div>
+      </div>
+      <div class="sidebar-section">
+        <button class="sidebar-btn" data-section="comments">💬 Comments</button>
+      </div>
+      <div class="sidebar-section contact">
+        <div><b>Contact:</b></div>
+        <div>Gmail: <a href="mailto:common.core26@gmail.com">common.core26@gmail.com</a></div>
+        <div>IG: <a href="https://instagram.com/common_core26" target="_blank">@common_core26</a></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main">
+    <!-- Welcome/Intro Section -->
+    <section id="welcomeSection" class="centered">
+      <div class="intro-card">
+        <h1>Welcome to Common Core 26</h1>
+        <p>
+          <b>EN:</b> This website offers lessons, exercises, and a student community. Students can upload content. <br>
+          <b>FR:</b> Ce site propose des leçons, des exercices et une communauté d'élèves. Les élèves peuvent ajouter du contenu. <br>
+          <b>AR:</b> يحتوي هذا الموقع على دروس، تمارين، ومجتمع للطلاب. يمكن للطلاب تحميل الدروس والتمارين.
+        </p>
+        <p>
+          <b>Made by a student</b> | <b>Réalisé par un élève</b> | <b>أنجزه تلميذ</b>
+        </p>
+        <div class="contact-info">
+          <span>Gmail: common.core26@gmail.com</span> | 
+          <span>Instagram: @common_core26</span>
+        </div>
+        <button id="registerBtn" class="primary-btn">Register / تسجيل / S'inscrire</button>
+      </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="registerSection" class="centered hidden">
+      <div class="form-card">
+        <h2>Register</h2>
+        <form id="registerForm">
+          <label>
+            Name / الاسم / Nom:
+            <input type="text" id="regName" required>
+          </label>
+          <label>
+            City / المدينة / Ville:
+            <input type="text" id="regCity" required>
+          </label>
+          <button type="submit" class="primary-btn">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Home Section -->
+    <section id="homeSection" class="hidden">
+      <h2 id="greeting"></h2>
+      <div class="schedule-card">
+        <h3 class="schedule-title">Your Weekly Schedule</h3>
+        <div id="scheduleTable"></div>
+      </div>
+    </section>
+
+    <!-- Dynamic Content Area -->
+    <section id="dynamicSection" class="hidden"></section>
+  </main>
+
+  <!-- Overlay for modals -->
+  <div id="modalOverlay" class="hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
